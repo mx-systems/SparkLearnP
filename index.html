@@ -538,7 +538,7 @@ const NATIVE=window.SparkStore||null;
 const GATING=true;
 const PRICES={plus_y:"€29,99",plus_m:"€4,99",pack:"€4,99"};
 /* install count: one download per device of a GitHub release file, read back by tools/installs.py */
-const INSTALL_PING="https://github.com/mx-systems/SparkLearn/releases/download/stats/install.txt";
+const INSTALL_PING="https://github.com/carlosCastro99/thiirfv588wui5773/releases/download/stats/install.txt";
 function countInstall(){
   if(NATIVE||S.installCounted||location.hostname!=="carloscastro99.github.io"||!navigator.onLine||navigator.globalPrivacyControl)return;
   fetch(INSTALL_PING,{mode:"no-cors",cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer"}).then(()=>{S.installCounted=1;save()}).catch(()=>{});
